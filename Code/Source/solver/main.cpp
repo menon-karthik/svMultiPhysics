@@ -163,7 +163,8 @@ void iterate_precomputed_time(Simulation* simulation) {
             n1 = cTS % lM.Ys.nslices() - 1;
           }
         } else {
-          n1 = static_cast<int>(rT / precompDt) - 1;
+          //n1 = static_cast<int>(rT / precompDt) - 1;
+          n1 = static_cast<int>(rT / precompDt);
           alpha = std::fmod(rT, precompDt);
         }
         n2 = n1 + 1;
